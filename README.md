@@ -1,0 +1,2 @@
+# agenticAI
+Simple agentic AI
